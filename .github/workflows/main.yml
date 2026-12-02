@@ -1,0 +1,12 @@
+name: Main
+on: push
+jobs:
+ lint:
+  runs-on: [ubuntu-latest, windobs-latest]
+  steps:
+    - name: Checkout
+      uses: actions/checkout@v3
+    - name: Install deps
+      run: npm ci
+    - name: Lint 
+      run: nmp run lint
