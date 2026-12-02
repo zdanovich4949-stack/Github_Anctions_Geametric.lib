@@ -7,25 +7,25 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v3
       - name: Lint
-          run: npm run lint
+        run: npm run lint
   test_ubuntu:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v3
-      - name: Run uint tests
-        run: python3 -m unittests
+      - name: Run unit tests
+        run: python3 -m unittest
   lint-windows:
     runs-on: windows-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v3
       - name: Lint
-          run: npm run lint
-  test_windows: 
+        run: npm run lint
+  test_windows:
     runs-on: windows-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v3
-      - name: Run uint tests
-        run: python3 -m unittests
+      - name: Run unit tests
+        run: python3 -m unittest
